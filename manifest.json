@@ -1,7 +1,7 @@
 {
-  "name": "منظومة المتابعة التربوية - ابتدائية الأخوين العايب-البياضة",
-  "short_name": "الأخوين العايب",
-  "description": "منظومة المتابعة التربوية لابتدائية الأخوين العايب - البياضة",
+  "name": "School Digitization - El-Aieb Brothers Primary School",
+  "short_name": "School Digitization",
+  "description": "منظومة المتابعة التربوية - ابتدائية الأخوين العايب - البياضة (School Digitization)",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
