@@ -1,0 +1,26 @@
+{
+  "name": "منظومة المتابعة التربوية - ابتدائية الأخوين العايب-البياضة",
+  "short_name": "الأخوين العايب",
+  "description": "منظومة المتابعة التربوية لابتدائية الأخوين العايب - البياضة",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
