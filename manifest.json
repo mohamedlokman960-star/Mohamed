@@ -1,7 +1,7 @@
 {
   "name": "school digitization",
   "short_name": "school digitization",
-  "start_url": "./school_a-15_12_2026.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#dbeafe",
